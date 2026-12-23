@@ -1,28 +1,14 @@
 @import "tailwindcss";
 
-/* ===== AVIATION HIGH-CONTRAST TOKENS ===== */
+/* ===== WARM-PAPER LIGHT PALETTE ===== */
 :root {
-  --bg: #09090b;
-  --surface: #111114;
-  --border: #202024;
-  --border-strong: #323238;
-  --fg: #fafafa;
-  --fg-secondary: #a1a1aa;
-  --fg-muted: #8a8a93;
-  --signal: #f97316;
-
-  color-scheme: dark;
-}
-
-html[data-theme="light"] {
-  --bg: #fafafa;
-  --surface: #f1f1f3;
-  --border: #e4e4e7;
-  --border-strong: #a1a1aa;
-  --fg: #09090b;
-  --fg-secondary: #3f3f46;
-  --fg-muted: #52525b;
-  --signal: #ea580c;
+  --bg: #faf9f6;
+  --surface: #f2f0ea;
+  --border: #e6e3dc;
+  --border-strong: #c8c3b8;
+  --fg: #141413;
+  --fg-secondary: #44403c;
+  --fg-muted: #6b665f;
 
   color-scheme: light;
 }
@@ -36,8 +22,8 @@ html[data-theme="light"] {
   --color-fg: var(--fg);
   --color-fg-secondary: var(--fg-secondary);
   --color-fg-muted: var(--fg-muted);
-  --color-signal: var(--signal);
 
+  --font-serif: var(--font-newsreader);
   --font-sans: var(--font-inter);
   --font-mono: var(--font-jetbrains-mono);
 }
@@ -61,19 +47,6 @@ body {
   line-height: 1.7;
 }
 
-/* ===== THEME TOGGLE LABELS ===== */
-.theme-label-dark {
-  display: none;
-}
-
-html[data-theme="light"] .theme-label-light {
-  display: none;
-}
-
-html[data-theme="light"] .theme-label-dark {
-  display: inline;
-}
-
 /* ===== SELECTION ===== */
 ::selection {
   background: var(--fg);
@@ -90,10 +63,6 @@ html[data-theme="light"] .theme-label-dark {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--border);
-  border-radius: 3px;
-}
-
-::-webkit-scrollbar-thumb:hover {
   background: var(--border-strong);
+  border-radius: 3px;
 }

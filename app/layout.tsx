@@ -1,21 +1,20 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Inter, JetBrains_Mono, Newsreader } from "next/font/google";
 import "./globals.css";
 
-/**
- * Inter - Primary sans-serif font for body text
- * Clean, geometric, highly readable at all sizes
- */
+const newsreader = Newsreader({
+  variable: "--font-newsreader",
+  subsets: ["latin"],
+  style: ["normal", "italic"],
+  display: "swap",
+});
+
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
   display: "swap",
 });
 
-/**
- * JetBrains Mono - Monospace font for code-like text
- * Technical feel, clean ligatures
- */
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
   subsets: ["latin"],
@@ -30,32 +29,32 @@ const siteUrl =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Ayush Jangid | Independent Systems Builder",
+  title: "Ayush Jangid",
   description:
-    "I build and stress-test AI systems under real-world constraints. Focused on systems, reasoning, and coordination.",
+    "Self-taught AI systems developer in Jaipur. Building EvoSell Automation Services and applied field software.",
   keywords: [
-    "AI systems",
-    "systems engineering",
-    "machine learning",
-    "reasoning systems",
     "Ayush Jangid",
+    "EvoSell Automation Services",
+    "AI systems",
+    "field software",
+    "Jaipur",
   ],
   authors: [{ name: "Ayush Jangid" }],
   openGraph: {
-    title: "Ayush Jangid | Independent Systems Builder",
-    description: "I build and stress-test AI systems under real-world constraints.",
+    title: "Ayush Jangid",
+    description:
+      "Self-taught AI systems developer in Jaipur. Building EvoSell Automation Services and applied field software.",
     url: "/",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ayush Jangid | Independent Systems Builder",
-    description: "I build and stress-test AI systems under real-world constraints.",
+    title: "Ayush Jangid",
+    description:
+      "Self-taught AI systems developer in Jaipur. Building EvoSell Automation Services and applied field software.",
     creator: "@jangidaayus",
   },
 };
-
-const themeInitScript = `try{if(localStorage.getItem("theme")==="light"){document.documentElement.dataset.theme="light"}}catch(e){}`;
 
 export default function RootLayout({
   children,
@@ -63,12 +62,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
-      </head>
+    <html lang="en">
       <body
-        className={`${inter.variable} ${jetbrainsMono.variable} antialiased`}
+        className={`${newsreader.variable} ${inter.variable} ${jetbrainsMono.variable} antialiased`}
       >
         {children}
       </body>

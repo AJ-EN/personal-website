@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Ayush Jangid — Independent Systems Builder";
+export const alt = "Ayush Jangid";
 
 export const size = {
   width: 1200,
@@ -19,55 +19,27 @@ export default function Image() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#09090b",
-          padding: "76px 88px",
-          color: "#fafafa",
+          backgroundColor: "#faf9f6",
+          padding: "84px 92px",
+          color: "#141413",
           fontFamily: "sans-serif",
         }}
       >
-        {/* Top status row */}
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: "12px",
-          }}
-        >
-          <div
-            style={{
-              width: "10px",
-              height: "10px",
-              borderRadius: "9999px",
-              backgroundColor: "#f97316",
-            }}
-          />
-          <span
-            style={{
-              fontSize: "18px",
-              letterSpacing: "0.18em",
-              color: "#8a8a93",
-              textTransform: "uppercase",
-            }}
-          >
-            JAIPUR, IN
-          </span>
-        </div>
-
-        {/* Center identity block */}
         <div
           style={{
             display: "flex",
             flexDirection: "column",
-            gap: "16px",
+            gap: "20px",
+            marginTop: "80px",
           }}
         >
           <div
             style={{
-              fontSize: "80px",
-              fontWeight: 600,
+              fontSize: "84px",
+              fontWeight: 500,
               letterSpacing: "-0.03em",
               lineHeight: 1.05,
-              color: "#fafafa",
+              color: "#141413",
             }}
           >
             Ayush Jangid
@@ -76,15 +48,14 @@ export default function Image() {
             style={{
               fontSize: "30px",
               fontWeight: 400,
-              color: "#a1a1aa",
+              color: "#44403c",
               letterSpacing: "-0.01em",
             }}
           >
-            Independent Systems Builder
+            EvoSell Automation Services &amp; Applied Field Software
           </div>
         </div>
 
-        {/* Bottom hairline and handle */}
         <div
           style={{
             display: "flex",
@@ -96,19 +67,18 @@ export default function Image() {
             style={{
               width: "100%",
               height: "1px",
-              backgroundColor: "#202024",
+              backgroundColor: "#e6e3dc",
             }}
           />
           <div
             style={{
               display: "flex",
               alignItems: "center",
-              justifyContent: "space-between",
-              fontSize: "22px",
-              color: "#8a8a93",
+              fontSize: "24px",
+              color: "#6b665f",
             }}
           >
-            <span>@jangidaayus</span>
+            Jaipur, India · @jangidaayus
           </div>
         </div>
       </div>
