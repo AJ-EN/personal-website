@@ -11,7 +11,7 @@ const selectedWork: Project[] = [
     years: "2026",
     // Add href: "https://..." here once an unlisted demo video URL is ready.
     description:
-      "Custom WhatsApp Business API lead-capture and follow-up backends handling 50 to 75 daily buyer chats with daily owner summary reports across five word-of-mouth Indian B2B clients. Now being packaged into a repeatable IndiaMART-to-WhatsApp product.",
+      "Custom WhatsApp Business API backends handling 50 to 75 daily buyer chats with daily owner summary reports across five word-of-mouth B2B clients. Currently packaging the core pipeline into a repeatable IndiaMART-to-WhatsApp product.",
   },
   {
     title: "SilicoTrack",
@@ -32,7 +32,7 @@ const selectedWork: Project[] = [
     years: "2026",
     href: "https://github.com/AJ-EN/medpredict-AI",
     description:
-      "Causal medicine demand forecasting platform using weather regressors. First Runner-Up, Government of Rajasthan, TiE Rajasthan, and IndiaAI.",
+      "Causal medicine demand forecasting platform using weather regressors. 1st Runner-Up (Rs. 50,000 prize), Rajasthan Regional AI Impact Conference 2026 AI Hackathon (IndiaAI & Government of Rajasthan).",
   },
 ];
 
@@ -77,9 +77,8 @@ export default function Home() {
           <p>
             I skipped traditional university after high school to study computer
             systems and software engineering independently. Today I am building
-            EvoSell, starting from custom WhatsApp lead-capture backends running
-            for five Indian manufacturing and trading businesses and turning
-            them into a repeatable IndiaMART-to-WhatsApp product.
+            EvoSell, software that automates buyer lead capture and follow-ups
+            on WhatsApp for Indian manufacturing and trading businesses.
           </p>
           <p>
             Outside EvoSell, I build local-first healthcare prototypes, offline
