@@ -22,7 +22,14 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "Ayush Jangid | Independent Systems Builder",
   description:
     "I build and stress-test AI systems under real-world constraints. Focused on systems, reasoning, and coordination.",
@@ -37,7 +44,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Ayush Jangid | Independent Systems Builder",
     description: "I build and stress-test AI systems under real-world constraints.",
+    url: "/",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ayush Jangid | Independent Systems Builder",
+    description: "I build and stress-test AI systems under real-world constraints.",
+    creator: "@jangidaayus",
   },
 };
 

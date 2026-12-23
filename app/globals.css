@@ -21,12 +21,13 @@
   /* Accent colors */
   --tron-cyan: #00d4ff;
   --tron-cyan-dim: #00a8cc;
-  --tron-blue: #0066ff;
   
   /* Text colors */
   --tron-text: #e8eaed;
   --tron-text-secondary: #8b9298;
-  --tron-text-muted: #5a6269;
+  --tron-text-muted: #828a91;
+
+  color-scheme: dark;
   
   /* Effects — kept subtle for research-lab aesthetic */
   --glow-cyan: 0 0 12px rgba(0, 212, 255, 0.15);
@@ -42,7 +43,6 @@
   --color-tron-grid: var(--tron-grid);
   --color-tron-cyan: var(--tron-cyan);
   --color-tron-cyan-dim: var(--tron-cyan-dim);
-  --color-tron-blue: var(--tron-blue);
   --color-tron-text: var(--tron-text);
   --color-tron-text-secondary: var(--tron-text-secondary);
   --color-tron-text-muted: var(--tron-text-muted);
@@ -52,8 +52,15 @@
 }
 
 /* ===== BASE STYLES ===== */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 html {
-  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--tron-grid) var(--tron-darker);
 }
 
 body {
@@ -66,14 +73,14 @@ body {
 }
 
 /* 
- * Grid background — desktop only, extremely subtle (≤5% opacity)
+ * Grid background — desktop only, subtle (3% opacity)
  * Disabled on mobile to keep the interface clean and readable
  */
 @media (min-width: 768px) {
   body {
     background-image: 
-      linear-gradient(rgba(15, 19, 24, 0.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(15, 19, 24, 0.06) 1px, transparent 1px);
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
     background-size: 60px 60px;
     background-position: center center;
   }
@@ -84,37 +91,6 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 500;
   letter-spacing: -0.02em;
   line-height: 1.3;
-}
-
-/* 
- * ===== GLOW UTILITIES =====
- * IMPORTANT: Glow effects apply ONLY to:
- * - Headers (h1, h2, h3)
- * - Active hover states on links/buttons
- * NEVER apply to body text — it kills readability.
- */
-.glow-text {
-  text-shadow: var(--glow-cyan-subtle);
-}
-
-.glow-text-strong {
-  text-shadow: var(--glow-cyan);
-}
-
-.glow-border {
-  box-shadow: var(--glow-border);
-}
-
-/* ===== LINK STYLES ===== */
-.link-glow {
-  color: var(--tron-cyan);
-  text-decoration: none;
-  transition: all 0.2s ease;
-  position: relative;
-}
-
-.link-glow:hover {
-  text-shadow: var(--glow-cyan);
 }
 
 /* ===== SECTION HEADER UNDERLINE ===== */
@@ -151,18 +127,6 @@ h1, h2, h3, h4, h5, h6 {
     transparent
   );
   opacity: 0.3;
-}
-
-/* ===== CARD ===== */
-.tron-card {
-  background: rgba(10, 13, 18, 0.6);
-  border: 1px solid var(--tron-grid);
-  border-radius: 4px;
-  transition: all 0.3s ease;
-}
-
-.tron-card:hover {
-  border-color: rgba(0, 212, 255, 0.25);
 }
 
 /* ===== SELECTION ===== */
