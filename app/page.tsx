@@ -112,29 +112,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Operating Principles */}
-      <section className="mt-14 pt-10 border-t border-border">
-        <h2 className="font-serif text-xl font-normal text-fg mb-5">
-          Operating Principles
-        </h2>
-
-        <ol className="list-decimal list-outside pl-5 text-sm text-fg-secondary leading-relaxed space-y-3">
-          <li>
-            Deploy where the work happens. If a system breaks when the network
-            drops or power fluctuates, it is a prototype, not software.
-          </li>
-          <li>
-            Solve the bottleneck, not the hype. Small businesses rarely need
-            vague AI agents; they need deterministic, reliable WhatsApp lead
-            capture and follow-up workflows.
-          </li>
-          <li>
-            Engineering is accountability. Build with robust local fallback,
-            thorough telemetry, and obvious failure states.
-          </li>
-        </ol>
-      </section>
-
       {/* Footer */}
       <footer className="mt-16 pt-8 border-t border-border flex items-center justify-between gap-4 text-xs font-mono text-fg-muted">
         <span>© 2026 Ayush Jangid</span>
