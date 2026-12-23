@@ -7,10 +7,11 @@ type Project = {
 
 const selectedWork: Project[] = [
   {
-    title: "EvoSell Automation Services",
+    title: "EvoSell",
     years: "2026",
+    // Add href: "https://..." here once an unlisted demo video URL is ready.
     description:
-      "Production multi-tenant WhatsApp Business API lead capture, automated follow-ups, and analytics dashboards operating for five Indian B2B manufacturing and trading businesses.",
+      "Custom WhatsApp Business API lead-capture and follow-up backends handling 50 to 75 daily buyer chats with daily owner summary reports across five word-of-mouth Indian B2B clients. Now being packaged into a repeatable IndiaMART-to-WhatsApp product.",
   },
   {
     title: "SilicoTrack",
@@ -24,7 +25,7 @@ const selectedWork: Project[] = [
     years: "2026",
     href: "https://cardiac-ai-quest.vercel.app",
     description:
-      "Local-inference cardiovascular risk screening app combining client-side camera vitals (rPPG), Gemma 4 via Ollama, and genomic lookup tables.",
+      "Local-inference cardiovascular risk screening prototype combining client-side camera vitals (rPPG), Gemma 4 via Ollama, and genomic lookup tables.",
   },
   {
     title: "MedPredict AI",
@@ -32,20 +33,6 @@ const selectedWork: Project[] = [
     href: "https://github.com/AJ-EN/medpredict-AI",
     description:
       "Causal medicine demand forecasting platform using weather regressors. First Runner-Up, Government of Rajasthan, TiE Rajasthan, and IndiaAI.",
-  },
-  {
-    title: "ConcisAI",
-    years: "2025",
-    href: "https://concisai.com",
-    description:
-      "Voice AI mock interview and mentor dialogue platform built with Next.js, VAPI, and Gemini.",
-  },
-  {
-    title: "AI Prosthetic Co-Designer",
-    years: "2025",
-    href: "https://github.com/AJ-EN/AI-Prosthetic-Optimizer-YUVAi2025",
-    description:
-      "Multi-objective genetic algorithm (NSGA-II) with physics-informed constraints to reduce prosthetic manufacturing costs.",
   },
 ];
 
@@ -63,6 +50,10 @@ export default function Home() {
 
         <p className="mt-3 text-xs font-mono text-fg-muted leading-relaxed">
           Jaipur, India •{" "}
+          <a href="mailto:ayushjangid110@gmail.com" className={linkClass}>
+            ayushjangid110@gmail.com
+          </a>{" "}
+          •{" "}
           <a
             href="https://github.com/AJ-EN"
             target="_blank"
@@ -85,16 +76,15 @@ export default function Home() {
         <div className="mt-8 space-y-4 text-[15px] text-fg-secondary leading-relaxed">
           <p>
             I skipped traditional university after high school to study computer
-            systems and software engineering independently. Today I run EvoSell
-            Automation Services, building and maintaining WhatsApp Business API
-            lead capture, automated follow-ups, and analytics for five Indian
-            manufacturing and trading businesses.
+            systems and software engineering independently. Today I am building
+            EvoSell, starting from custom WhatsApp lead-capture backends running
+            for five Indian manufacturing and trading businesses and turning
+            them into a repeatable IndiaMART-to-WhatsApp product.
           </p>
           <p>
-            Outside client work, I build field-tested healthcare screening
-            tools, local-first inference harnesses, and applied software
-            designed to run reliably under real-world hardware, power, and
-            connectivity constraints.
+            Outside EvoSell, I build local-first healthcare prototypes, offline
+            inference harnesses, and applied software designed to run reliably
+            under real-world hardware and connectivity constraints.
           </p>
         </div>
       </header>
@@ -110,6 +100,26 @@ export default function Home() {
             <ProjectRow key={project.title} project={project} />
           ))}
         </div>
+      </section>
+
+      {/* Earlier */}
+      <section className="mt-10 pt-6 border-t border-border">
+        <h2 className="text-xs font-mono uppercase tracking-wider text-fg-muted mb-3">
+          Earlier
+        </h2>
+
+        <p className="text-sm text-fg-secondary leading-relaxed">
+          <a
+            href="https://github.com/AJ-EN/AI-Prosthetic-Optimizer-YUVAi2025"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-fg underline decoration-border-strong underline-offset-4 hover:decoration-fg transition-colors"
+          >
+            AI Prosthetic Co-Designer ↗
+          </a>
+          : multi-objective genetic algorithm (NSGA-II) with physics-informed
+          constraints for prosthetic socket design (2025).
+        </p>
       </section>
 
       {/* Footer */}

@@ -31,19 +31,19 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Ayush Jangid",
   description:
-    "Self-taught AI systems developer in Jaipur. Building EvoSell Automation Services and applied field software.",
+    "Self-taught AI systems developer in Jaipur. Building EvoSell and local-first AI systems.",
   keywords: [
     "Ayush Jangid",
-    "EvoSell Automation Services",
+    "EvoSell",
     "AI systems",
-    "field software",
+    "local-first AI",
     "Jaipur",
   ],
   authors: [{ name: "Ayush Jangid" }],
   openGraph: {
     title: "Ayush Jangid",
     description:
-      "Self-taught AI systems developer in Jaipur. Building EvoSell Automation Services and applied field software.",
+      "Self-taught AI systems developer in Jaipur. Building EvoSell and local-first AI systems.",
     url: "/",
     type: "website",
   },
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Ayush Jangid",
     description:
-      "Self-taught AI systems developer in Jaipur. Building EvoSell Automation Services and applied field software.",
+      "Self-taught AI systems developer in Jaipur. Building EvoSell and local-first AI systems.",
     creator: "@jangidaayus",
   },
 };

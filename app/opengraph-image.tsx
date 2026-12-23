@@ -52,7 +52,7 @@ export default function Image() {
               letterSpacing: "-0.01em",
             }}
           >
-            EvoSell Automation Services &amp; Applied Field Software
+            EvoSell · Local-First AI Systems
           </div>
         </div>
 
